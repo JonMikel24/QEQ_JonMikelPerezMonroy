@@ -1,3 +1,29 @@
 img {
     height: 10em;
 }
+.body {
+    font-family: Arial;
+    position: relative;
+
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px; 
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#perfilGithub img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#perfilGithub {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  text-align: center;
+}
